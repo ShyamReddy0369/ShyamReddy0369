@@ -32,7 +32,6 @@
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| [**LLM-Powered Backend Query Processing System**](https://github.com/ShyamReddy0369/LLM-Powered-Backend-Query-Processing-System) | Natural language-to-SQL engine with vector retrieval, embeddings, and containerized backend + UI. | Python, MySQL, ChromaDB, HuggingFace, Docker |
 | [**Sentinel Autonomous AIOps**](https://github.com/ShyamReddy0369/sentinel-autonomous-aiops) | Autonomous AIOps monitoring and remediation workflows. | TypeScript |
 | [**Dermoscopic Image Clarity (Deep Learning)**](https://github.com/ShyamReddy0369/Enhancing-Dermoscopic-Image-Clarity-Through-Hair-Segmentation-and-Removal-with-Deep-Learning) | Deep learning & image processing pipeline to segment and remove hair artifacts while preserving skin lesion texture. | Python, Deep Learning, Computer Vision |
 | [**Stock Market Predictive Analytics**](https://github.com/ShyamReddy0369/Predictive-Analytics-for-Stock-Market-using-LSTM-and-ARIMA) | Hybrid time-series forecasting application combining LSTM neural networks and ARIMA with interactive visualizations. | Python, LSTM, ARIMA |
